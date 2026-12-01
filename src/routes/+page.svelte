@@ -36,7 +36,7 @@
 			name: 'bun-svelte-spa',
 			description: 'A simple Svelte framework for Bun.',
 			url: 'https://github.com/TorstenDittmann/bun-svelte-spa'
-		},
+		}
 	];
 
 	const publications = [
@@ -50,13 +50,6 @@
 
 	const projects = [
 		{
-			name: 'hansi.codes',
-			description:
-				'Bring-your-own-key AI code review for GitHub that runs on your own model key.',
-			url: 'https://hansi.codes',
-			deprecated: false
-		},
-		{
 			name: 'sbx',
 			description:
 				'Self-hosted sandboxes for untrusted code, with one API across Docker, gVisor, Kata, and Firecracker.',
@@ -68,12 +61,6 @@
 			description:
 				'Deploy containers to your own servers with the simplicity of Docker Swarm and the features of Kubernetes.',
 			url: 'https://orch.torsten.work',
-			deprecated: false
-		},
-		{
-			name: 'fictioneer.app',
-			description: 'Distraction-free writing app for novelists with AI-powered assistance.',
-			url: 'https://fictioneer.app',
 			deprecated: false
 		},
 		{
